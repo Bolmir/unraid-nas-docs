@@ -5,7 +5,7 @@
 <h1 align="center">HOMELAB</h1>
 <p align="center">
   <strong>Unraid NAS · 192.168.1.160</strong><br/>
-  Automatisch gepflegte Dokumentation · Powered by Claude AI
+  Dokumentation · Powered by Claude AI
 </p>
 
 <p align="center">
@@ -66,5 +66,5 @@ Sonstiges    Homarr · Tor-Browser
 ---
 
 <p align="center">
-  <sub>Dokumentation wird automatisch von Claude AI aktualisiert (jeden Montag 03:00 UTC)</sub>
+  <sub>Dokumentation wird manuell via Claude AI gepflegt</sub>
 </p>
