@@ -60,7 +60,7 @@ Automation   WAHA
 Netzwerk     Nginx Proxy Manager · FlareSolverr
 Backup       Duplicacy · Appdata Backup
 Gaming       Valheim · TeamSpeak 6
-Sonstiges    Homarr · Tor-Browser
+Dashboard    Homarr
 ```
 
 ---
